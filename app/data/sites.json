@@ -1021,6 +1021,11 @@
     ],
     "courses": [
         {
+            "title": "资料星球",
+            "url": "https://resources.packscena.com/",
+            "desc": "中文学习与创作资料目录"
+        },
+        {
             "title": "Coursera",
             "url": "https://coursera.org",
             "desc": "全球高校在线课程平台"
